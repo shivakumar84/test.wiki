@@ -1,4 +1,4 @@
-Change request
-1 Product page changes
-2 Social Media changes
-3 **Add to cart bug fixed**
+* Change request
+* Product page changes
+* Social Media changes
+* **Add to cart bug fixed**
